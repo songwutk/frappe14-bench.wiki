@@ -2,7 +2,7 @@
 
 change data in mysql **global_priv** table change host column, set value to %
 
-`
+```
 MariaDB [mysql]> select host,user,password from user;
 +--------------+-------------+-------------------------------------------+
 | Host         | User        | Password                                  |
@@ -20,4 +20,4 @@ Query OK, 0 rows affected (0.065 sec)
 MariaDB [mysql]> flush privileges;
 Query OK, 0 rows affected (0.070 sec)
 
-`
+```

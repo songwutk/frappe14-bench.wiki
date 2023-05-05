@@ -3,7 +3,8 @@
 change data in mysql **global_priv** table change host column, set value to %
 
 ```
-docker exec -it -u0 fmariadb /bin/mysql -prootdocker
+docker exec -it -u0 mariadb /bin/mysql -prootdocker
+MariaDB [mysql]> use mysql;
 MariaDB [mysql]> select host,user,password from user;
 +--------------+-------------+-------------------------------------------+
 | Host         | User        | Password                                  |
